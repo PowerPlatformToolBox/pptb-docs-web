@@ -18,7 +18,7 @@
     "@sindresorhus/slugify": "^2.2.1",
     "@tailwindcss/postcss": "^4.3.3",
     "@tailwindcss/typography": "^0.5.16",
-    "@types/mdx": "^2.0.13",
+    "@types/mdx": "^2.0.14",
     "@types/react-highlight-words": "^0.20.0",
     "acorn": "^8.15.0",
     "clsx": "^2.1.1",
