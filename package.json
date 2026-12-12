@@ -32,7 +32,7 @@
     "prettier-plugin-organize-imports": "^4.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-highlight-words": "^0.21.0",
+    "react-highlight-words": "^0.21.1",
     "remark": "^15.0.1",
     "remark-gfm": "^4.0.1",
     "remark-mdx": "^3.1.1",
