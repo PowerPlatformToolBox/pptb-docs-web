@@ -20,7 +20,7 @@
     "@tailwindcss/typography": "^0.5.16",
     "@types/mdx": "^2.0.14",
     "@types/react-highlight-words": "^0.20.1",
-    "acorn": "^8.19.0",
+    "acorn": "^8.19.2",
     "clsx": "^2.1.1",
     "fast-glob": "^3.3.3",
     "flexsearch": "^0.8.212",
